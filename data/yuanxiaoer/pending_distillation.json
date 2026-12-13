@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T14:27:45.422604+08:00",
+  "checked_at": "2026-12-13T13:08:57.875025+08:00",
   "baseline": "2026-09-25",
   "items": [
     {
@@ -291,7 +291,12 @@
         "106040540",
         "106040491",
         "106039488",
-        "106037532"
+        "106037532",
+        "106085792",
+        "106079269",
+        "106079265",
+        "106079251",
+        "106079246"
       ],
       "body_sha256": "05f3851938a80bb81f1b249be4e3b8e70e43556a4765207f90ef2df3272a0211",
       "image_pending": true,
@@ -893,6 +898,48 @@
             "https://image.tgb.cn/img/2026/11/10/iqaosbk0ftaa.png_760w.png"
           ],
           "sha256": "57c2f69c4ccb4f1dec24fe636873bddaba3d4285444b61709bbad6468ed9fda2",
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "id": "2xtJFkQPg4F",
+      "title": "[红包]静待冰点，蓄势再战（华为消息详细解读）",
+      "date": "2026-12-13 02:15:43",
+      "url": "https://m.tgb.cn/a/2xtJFkQPg4F",
+      "body_pending": true,
+      "reply_ids": [
+        "106091890",
+        "106091878"
+      ],
+      "body_sha256": "66f46a290a6282a21fc7adabdfe69fce448bd03b0ca2e1d53b556d93731f893a",
+      "image_pending": true,
+      "post_image_sha256": "aa7e476fa390684913c8166d0b1b0c765240427836f2c6b74aa14f6f743fe330",
+      "reply_image_ids": [],
+      "reply_image_sha256": {},
+      "unreviewed_images": [
+        {
+          "location": "post",
+          "reply_id": null,
+          "urls": [
+            "https://image.tgb.cn/img/2026/12/13/yjfdmnr57174.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/1j0wb8uj8q74.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/0j9owtv9674o.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/7jf5st22q74o.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/cokxv0i8x447.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/xkxo2qq44jx7.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/0vm62z08hmh7.jpeg_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/jpd823yo2bg7.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/4f9dlpd8ie27.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/enpvfcaes3u7.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/rdcdf84p2a67.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/spwojv7comk7.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/k73100esrsy7.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/dpzsqxb5o74o.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/93fdpfrsihh7.png_760w.png",
+            "https://image.tgb.cn/img/2026/12/13/on60bnwpc74o.png_760w.png"
+          ],
+          "sha256": "aa7e476fa390684913c8166d0b1b0c765240427836f2c6b74aa14f6f743fe330",
           "status": "available"
         }
       ]
