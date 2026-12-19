@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T02:01:55.535470+08:00",
+  "checked_at": "2026-12-20T01:30:29.481587+08:00",
   "since": "2026-10-09",
   "feed_scope": "All author-feed pages; new main posts and recent activity in old threads",
   "feed_pages": 24,
@@ -13,24 +13,10 @@
       "date": "2026-12-13 02:15:43",
       "url": "https://m.tgb.cn/a/2xtJFkQPg4F",
       "new_reply_ids": [
-        "106419970",
-        "106423067",
-        "106424264",
-        "106425269",
-        "106426805",
-        "106442289",
-        "106443967",
-        "106443979",
-        "106443986",
-        "106443993",
-        "106444188",
-        "106444867",
-        "106445371",
-        "106445623",
-        "106446053",
-        "106446123",
-        "106475874",
-        "106476845"
+        "106479619",
+        "106483271",
+        "106487784",
+        "106499307"
       ],
       "body_changed": false
     }
@@ -2320,7 +2306,11 @@
         "106425269",
         "106424264",
         "106423067",
-        "106419970"
+        "106419970",
+        "106499307",
+        "106487784",
+        "106483271",
+        "106479619"
       ],
       "body_sha256": "66f46a290a6282a21fc7adabdfe69fce448bd03b0ca2e1d53b556d93731f893a",
       "image_pending": true,
@@ -2331,7 +2321,8 @@
         "106242521",
         "106285436",
         "106384816",
-        "106444188"
+        "106444188",
+        "106483271"
       ],
       "reply_image_sha256": {
         "106208294": "6dca80249608781aa3c9035e788a3b98e2b28033cf393b271be65de9472d0f2e",
@@ -2339,7 +2330,8 @@
         "106242521": "e62c7e4dd893ca52da9c629f7d16f97cafaeec4351d431b4e1ce42b0168c5015",
         "106285436": "cc4c00f99417fb7c4fbbb7d955d410beb7819584f3651379a2c2f8b8f90bf84f",
         "106384816": "b00542836820ed93d0c9e2a2d26fcfa2ad5499d086331423baa5fd8fa4d80bbc",
-        "106444188": "0342d0abd448aabc3bf1157c4395e77fab1df5fdd5eaf6a7be327ca09a065de4"
+        "106444188": "0342d0abd448aabc3bf1157c4395e77fab1df5fdd5eaf6a7be327ca09a065de4",
+        "106483271": "f645d11d47061349eca2ab63c0e7a9b43ef7867a3b9d0569bd9586dc972fc84a"
       },
       "unreviewed_images": [
         {
@@ -2418,6 +2410,15 @@
             "https://image.tgb.cn/img/2026/12/18/8cm7uhmfwhbc.png_760w.png"
           ],
           "sha256": "0342d0abd448aabc3bf1157c4395e77fab1df5fdd5eaf6a7be327ca09a065de4",
+          "status": "available"
+        },
+        {
+          "location": "reply",
+          "reply_id": "106483271",
+          "urls": [
+            "https://image.tgb.cn/img/2026/12/19/3n61rkoi5w5d.jpg_760w.png"
+          ],
+          "sha256": "f645d11d47061349eca2ab63c0e7a9b43ef7867a3b9d0569bd9586dc972fc84a",
           "status": "available"
         }
       ]
