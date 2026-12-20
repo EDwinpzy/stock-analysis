@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T01:30:29.481587+08:00",
+  "checked_at": "2026-12-21T01:39:53.859043+08:00",
   "baseline": "2026-09-25",
   "items": [
     {
@@ -2289,7 +2289,32 @@
         "106499307",
         "106487784",
         "106483271",
-        "106479619"
+        "106479619",
+        "106520091",
+        "106520072",
+        "106518974",
+        "106514056",
+        "106513907",
+        "106513893",
+        "106513194",
+        "106513007",
+        "106512869",
+        "106512662",
+        "106512293",
+        "106512283",
+        "106511950",
+        "106511885",
+        "106511881",
+        "106511701",
+        "106511689",
+        "106510986",
+        "106510938",
+        "106510890",
+        "106510868",
+        "106510684",
+        "106502212",
+        "106500525",
+        "106500524"
       ],
       "body_sha256": "66f46a290a6282a21fc7adabdfe69fce448bd03b0ca2e1d53b556d93731f893a",
       "image_pending": true,
@@ -2301,7 +2326,10 @@
         "106285436",
         "106384816",
         "106444188",
-        "106483271"
+        "106483271",
+        "106511881",
+        "106510868",
+        "106502212"
       ],
       "reply_image_sha256": {
         "106208294": "6dca80249608781aa3c9035e788a3b98e2b28033cf393b271be65de9472d0f2e",
@@ -2310,7 +2338,10 @@
         "106285436": "cc4c00f99417fb7c4fbbb7d955d410beb7819584f3651379a2c2f8b8f90bf84f",
         "106384816": "b00542836820ed93d0c9e2a2d26fcfa2ad5499d086331423baa5fd8fa4d80bbc",
         "106444188": "0342d0abd448aabc3bf1157c4395e77fab1df5fdd5eaf6a7be327ca09a065de4",
-        "106483271": "f645d11d47061349eca2ab63c0e7a9b43ef7867a3b9d0569bd9586dc972fc84a"
+        "106483271": "f645d11d47061349eca2ab63c0e7a9b43ef7867a3b9d0569bd9586dc972fc84a",
+        "106511881": "65aae5c114fdd194ef4ddb93d628fd05031b41bb3dbe61f1e5d35b154f9d74f7",
+        "106510868": "fbcd3d05414049a4c89355c3ea2bed855b2e5bddd5faf555cd35b15c2ae4aa8e",
+        "106502212": "a49d2fba4dadb07c290857c8981d0f49ae96056e78362a046cf0d72aa546e983"
       },
       "unreviewed_images": [
         {
@@ -2398,6 +2429,33 @@
             "https://image.tgb.cn/img/2026/12/19/3n61rkoi5w5d.jpg_760w.png"
           ],
           "sha256": "f645d11d47061349eca2ab63c0e7a9b43ef7867a3b9d0569bd9586dc972fc84a",
+          "status": "available"
+        },
+        {
+          "location": "reply",
+          "reply_id": "106511881",
+          "urls": [
+            "https://image.tgb.cn/img/2026/12/20/rbyjigljg7fe.jpg_760w.png"
+          ],
+          "sha256": "65aae5c114fdd194ef4ddb93d628fd05031b41bb3dbe61f1e5d35b154f9d74f7",
+          "status": "available"
+        },
+        {
+          "location": "reply",
+          "reply_id": "106510868",
+          "urls": [
+            "https://image.tgb.cn/img/2026/12/20/o5jzg72lie5o.jpg_760w.png"
+          ],
+          "sha256": "fbcd3d05414049a4c89355c3ea2bed855b2e5bddd5faf555cd35b15c2ae4aa8e",
+          "status": "available"
+        },
+        {
+          "location": "reply",
+          "reply_id": "106502212",
+          "urls": [
+            "https://image.tgb.cn/img/2026/12/20/ea8n8g5jm4e5.jpg_760w.png"
+          ],
+          "sha256": "a49d2fba4dadb07c290857c8981d0f49ae96056e78362a046cf0d72aa546e983",
           "status": "available"
         }
       ]
