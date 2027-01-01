@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T04:28:41.375367+08:00",
+  "checked_at": "2027-01-02T04:45:44.070586+08:00",
   "baseline": "2026-09-25",
   "items": [
     {
@@ -3417,18 +3417,22 @@
         "107005879",
         "107005877",
         "107005598",
-        "107005515"
+        "107005515",
+        "107059181",
+        "107058940"
       ],
       "body_sha256": "7519b92b83ae352989830a94f6d922cc1686a30eb8e861ace825bb9036b81e11",
       "image_pending": true,
       "post_image_sha256": "ab5635e37504daa080f70c4c275cade9e5b4572e692166ff07cd43fb8fbed9ec",
       "reply_image_ids": [
         "107032057",
-        "107027163"
+        "107027163",
+        "107058940"
       ],
       "reply_image_sha256": {
         "107032057": "8ea612c9f9dbb374065d0fec595805104e3edd895a5f65712b4dd97e0b445ec6",
-        "107027163": "e24a974c2b50c5ea481f7d13a36a28ec6f150f2e59bd218459d4559bae252e7a"
+        "107027163": "e24a974c2b50c5ea481f7d13a36a28ec6f150f2e59bd218459d4559bae252e7a",
+        "107058940": "713a5e94045c9546498c865e977f5e3e8b3ba453b0b07aa8a20face3048ac03e"
       },
       "unreviewed_images": [
         {
@@ -3457,6 +3461,15 @@
             "https://image.tgb.cn/img/2026/12/31/39ipr0wmreyp.jpg_760w.png"
           ],
           "sha256": "e24a974c2b50c5ea481f7d13a36a28ec6f150f2e59bd218459d4559bae252e7a",
+          "status": "available"
+        },
+        {
+          "location": "reply",
+          "reply_id": "107058940",
+          "urls": [
+            "https://image.tgb.cn/img/2027/01/01/c7bn453xku7p.jpg_760w.png"
+          ],
+          "sha256": "713a5e94045c9546498c865e977f5e3e8b3ba453b0b07aa8a20face3048ac03e",
           "status": "available"
         }
       ]
